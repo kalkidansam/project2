@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #0f3d3e;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+    margin-top: 0.5em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    height: 100%;
+    padding: 8em 2em;
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-size: 2.5em;
+    margin-bottom: 1em;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 0 auto 2em;
+}
+
+.hero-text button {
+    padding: 1em 2em;
+    border: none;
+    background-color: #ffd700;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero-text button:hover {
+    background-color: #ffcc00;
+}
+
+/* Main Content */
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 2em;
+}
+
+section {
+    margin-bottom: 3em;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+ul {
+    list-style: square;
+    padding-left: 1.5em;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* Form */
+form {
+    background-color: #f4f4f4;
+    padding: 2em;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 0.8em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 0.8em 1.5em;
+    border: none;
+    background-color: #0f3d3e;
+    color: white;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #145f60;
+}
+
+/* Footer */
+footer {
+    background-color: #0f3d3e;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
